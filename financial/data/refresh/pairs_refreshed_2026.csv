@@ -1,0 +1,19 @@
+pair,policy,variable,median_to_2023,median_to_2026,delta,median_2024_2026,same_sign_share,last
+high rates vs GDP 6m before,fed_funds,gdp+6,0.7505,0.7275,-0.023,0.444,1.0,0.4946
+high rates vs low unemployment,fed_funds,unemployment,-0.7394,-0.7232,0.0162,-0.3858,0.921,-0.4826
+high rates vs M2 velocity,fed_funds,m2v,0.69,0.6717,-0.0183,0.6515,0.724,0.482
+high rates vs sticky CPI 12m after,fed_funds,sticky_cpi-12,0.6001,0.5711,-0.0291,-0.3398,0.843,-0.3811
+inversion vs unemployment,t10y2y,unemployment,0.7979,0.7762,-0.0217,0.3608,1.0,0.473
+inversion vs GDP 6m before,t10y2y,gdp+6,-0.7612,-0.6982,0.063,-0.3202,1.0,-0.3603
+inversion vs GDP y/y 12m before,t10y2y,gdp_yoy+12,-0.7013,-0.6786,0.0228,-0.5562,1.0,-0.5401
+bank assets vs GDP 6m before,bank_assets,gdp+6,0.6565,0.6397,-0.0168,-0.217,0.885,-0.1772
+bank assets vs unemployment 6m before,bank_assets,unemployment+6,-0.6295,-0.6041,0.0254,0.4619,0.841,0.3537
+bank assets y/y vs GDP y/y,bank_assets_yoy,gdp_yoy,0.2335,0.1777,-0.0558,-0.4936,0.597,-0.5185
+bank assets y/y vs unemployment 6m after,bank_assets_yoy,unemployment-6,-0.3081,-0.2903,0.0178,0.3694,0.811,0.3415
+bank assets y/y vs S&P 500,bank_assets_yoy,sp500,0.2742,0.2632,-0.011,0.2094,0.995,0.1616
+Fed assets vs GDP 6m before,fed_assets,gdp+6,-0.1734,-0.1721,0.0014,-0.1759,1.0,-0.1122
+Fed assets vs unemployment 6m before,fed_assets,unemployment+6,0.6222,0.5815,-0.0407,0.5105,1.0,0.3468
+Fed assets y/y vs GDP y/y,fed_assets_yoy,gdp_yoy,,-0.5482,,-0.5473,1.0,-0.5576
+Fed assets y/y vs unemployment 6m after,fed_assets_yoy,unemployment-6,,0.2853,,0.2818,1.0,0.2432
+rates vs oil,fed_funds,oil,0.1551,0.2243,0.0692,0.367,0.711,0.1681
+rates vs gold,fed_funds,gold,-0.5373,-0.2288,0.3085,-0.0843,1.0,-0.2768

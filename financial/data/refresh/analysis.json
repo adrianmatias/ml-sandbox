@@ -1,0 +1,581 @@
+{
+  "window_months": 120,
+  "old_end": "2023-02-01",
+  "new_end": "2026-11-01",
+  "old_pairs": [
+    {
+      "pair": "high rates vs GDP 6m before",
+      "policy": "fed_funds",
+      "variable": "gdp+6",
+      "median_to_2023": 0.7453,
+      "median_to_2026": 0.7453,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 1.0,
+      "last": 0.3308
+    },
+    {
+      "pair": "high rates vs low unemployment",
+      "policy": "fed_funds",
+      "variable": "unemployment",
+      "median_to_2023": -0.7403,
+      "median_to_2026": -0.7403,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 0.912,
+      "last": -0.5192
+    },
+    {
+      "pair": "high rates vs M2 velocity",
+      "policy": "fed_funds",
+      "variable": "m2v",
+      "median_to_2023": 0.699,
+      "median_to_2026": 0.699,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 0.687,
+      "last": 0.5066
+    },
+    {
+      "pair": "high rates vs sticky CPI 12m after",
+      "policy": "fed_funds",
+      "variable": "sticky_cpi-12",
+      "median_to_2023": 0.6169,
+      "median_to_2026": 0.6169,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 0.951,
+      "last": -0.0654
+    },
+    {
+      "pair": "inversion vs unemployment",
+      "policy": "t10y2y",
+      "variable": "unemployment",
+      "median_to_2023": 0.7728,
+      "median_to_2026": 0.7728,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 0.952,
+      "last": 0.442
+    },
+    {
+      "pair": "inversion vs GDP 6m before",
+      "policy": "t10y2y",
+      "variable": "gdp+6",
+      "median_to_2023": -0.714,
+      "median_to_2026": -0.714,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 1.0,
+      "last": -0.2746
+    },
+    {
+      "pair": "inversion vs GDP y/y 12m before",
+      "policy": "t10y2y",
+      "variable": "gdp_yoy+12",
+      "median_to_2023": -0.6941,
+      "median_to_2026": -0.6941,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 1.0,
+      "last": -0.4453
+    },
+    {
+      "pair": "bank assets vs GDP 6m before",
+      "policy": "bank_assets",
+      "variable": "gdp+6",
+      "median_to_2023": 0.7134,
+      "median_to_2026": 0.7134,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 0.988,
+      "last": -0.0641
+    },
+    {
+      "pair": "bank assets vs unemployment 6m before",
+      "policy": "bank_assets",
+      "variable": "unemployment+6",
+      "median_to_2023": -0.6926,
+      "median_to_2026": -0.6926,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 0.98,
+      "last": -0.1199
+    },
+    {
+      "pair": "bank assets y/y vs GDP y/y",
+      "policy": "bank_assets_yoy",
+      "variable": "gdp_yoy",
+      "median_to_2023": 0.487,
+      "median_to_2026": 0.487,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 0.866,
+      "last": -0.5896
+    },
+    {
+      "pair": "bank assets y/y vs unemployment 6m after",
+      "policy": "bank_assets_yoy",
+      "variable": "unemployment-6",
+      "median_to_2023": -0.6649,
+      "median_to_2026": -0.6649,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 0.895,
+      "last": 0.5151
+    },
+    {
+      "pair": "bank assets y/y vs S&P 500",
+      "policy": "bank_assets_yoy",
+      "variable": "sp500",
+      "median_to_2023": 0.2992,
+      "median_to_2026": 0.2992,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 0.904,
+      "last": 0.6207
+    },
+    {
+      "pair": "rates vs oil",
+      "policy": "fed_funds",
+      "variable": "oil",
+      "median_to_2023": 0.1151,
+      "median_to_2026": 0.1151,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 0.702,
+      "last": 0.0227
+    },
+    {
+      "pair": "rates vs gold",
+      "policy": "fed_funds",
+      "variable": "gold",
+      "median_to_2023": 0.0679,
+      "median_to_2026": 0.0679,
+      "delta": 0.0,
+      "median_2024_2026": null,
+      "same_sign_share": 0.532,
+      "last": -0.3193
+    }
+  ],
+  "new_pairs": [
+    {
+      "pair": "high rates vs GDP 6m before",
+      "policy": "fed_funds",
+      "variable": "gdp+6",
+      "median_to_2023": 0.7505,
+      "median_to_2026": 0.7275,
+      "delta": -0.023,
+      "median_2024_2026": 0.444,
+      "same_sign_share": 1.0,
+      "last": 0.4946
+    },
+    {
+      "pair": "high rates vs low unemployment",
+      "policy": "fed_funds",
+      "variable": "unemployment",
+      "median_to_2023": -0.7394,
+      "median_to_2026": -0.7232,
+      "delta": 0.0162,
+      "median_2024_2026": -0.3858,
+      "same_sign_share": 0.921,
+      "last": -0.4826
+    },
+    {
+      "pair": "high rates vs M2 velocity",
+      "policy": "fed_funds",
+      "variable": "m2v",
+      "median_to_2023": 0.69,
+      "median_to_2026": 0.6717,
+      "delta": -0.0183,
+      "median_2024_2026": 0.6515,
+      "same_sign_share": 0.724,
+      "last": 0.482
+    },
+    {
+      "pair": "high rates vs sticky CPI 12m after",
+      "policy": "fed_funds",
+      "variable": "sticky_cpi-12",
+      "median_to_2023": 0.6001,
+      "median_to_2026": 0.5711,
+      "delta": -0.0291,
+      "median_2024_2026": -0.3398,
+      "same_sign_share": 0.843,
+      "last": -0.3811
+    },
+    {
+      "pair": "inversion vs unemployment",
+      "policy": "t10y2y",
+      "variable": "unemployment",
+      "median_to_2023": 0.7979,
+      "median_to_2026": 0.7762,
+      "delta": -0.0217,
+      "median_2024_2026": 0.3608,
+      "same_sign_share": 1.0,
+      "last": 0.473
+    },
+    {
+      "pair": "inversion vs GDP 6m before",
+      "policy": "t10y2y",
+      "variable": "gdp+6",
+      "median_to_2023": -0.7612,
+      "median_to_2026": -0.6982,
+      "delta": 0.063,
+      "median_2024_2026": -0.3202,
+      "same_sign_share": 1.0,
+      "last": -0.3603
+    },
+    {
+      "pair": "inversion vs GDP y/y 12m before",
+      "policy": "t10y2y",
+      "variable": "gdp_yoy+12",
+      "median_to_2023": -0.7013,
+      "median_to_2026": -0.6786,
+      "delta": 0.0228,
+      "median_2024_2026": -0.5562,
+      "same_sign_share": 1.0,
+      "last": -0.5401
+    },
+    {
+      "pair": "bank assets vs GDP 6m before",
+      "policy": "bank_assets",
+      "variable": "gdp+6",
+      "median_to_2023": 0.6565,
+      "median_to_2026": 0.6397,
+      "delta": -0.0168,
+      "median_2024_2026": -0.217,
+      "same_sign_share": 0.885,
+      "last": -0.1772
+    },
+    {
+      "pair": "bank assets vs unemployment 6m before",
+      "policy": "bank_assets",
+      "variable": "unemployment+6",
+      "median_to_2023": -0.6295,
+      "median_to_2026": -0.6041,
+      "delta": 0.0254,
+      "median_2024_2026": 0.4619,
+      "same_sign_share": 0.841,
+      "last": 0.3537
+    },
+    {
+      "pair": "bank assets y/y vs GDP y/y",
+      "policy": "bank_assets_yoy",
+      "variable": "gdp_yoy",
+      "median_to_2023": 0.2335,
+      "median_to_2026": 0.1777,
+      "delta": -0.0558,
+      "median_2024_2026": -0.4936,
+      "same_sign_share": 0.597,
+      "last": -0.5185
+    },
+    {
+      "pair": "bank assets y/y vs unemployment 6m after",
+      "policy": "bank_assets_yoy",
+      "variable": "unemployment-6",
+      "median_to_2023": -0.3081,
+      "median_to_2026": -0.2903,
+      "delta": 0.0178,
+      "median_2024_2026": 0.3694,
+      "same_sign_share": 0.811,
+      "last": 0.3415
+    },
+    {
+      "pair": "bank assets y/y vs S&P 500",
+      "policy": "bank_assets_yoy",
+      "variable": "sp500",
+      "median_to_2023": 0.2742,
+      "median_to_2026": 0.2632,
+      "delta": -0.011,
+      "median_2024_2026": 0.2094,
+      "same_sign_share": 0.995,
+      "last": 0.1616
+    },
+    {
+      "pair": "Fed assets vs GDP 6m before",
+      "policy": "fed_assets",
+      "variable": "gdp+6",
+      "median_to_2023": -0.1734,
+      "median_to_2026": -0.1721,
+      "delta": 0.0014,
+      "median_2024_2026": -0.1759,
+      "same_sign_share": 1.0,
+      "last": -0.1122
+    },
+    {
+      "pair": "Fed assets vs unemployment 6m before",
+      "policy": "fed_assets",
+      "variable": "unemployment+6",
+      "median_to_2023": 0.6222,
+      "median_to_2026": 0.5815,
+      "delta": -0.0407,
+      "median_2024_2026": 0.5105,
+      "same_sign_share": 1.0,
+      "last": 0.3468
+    },
+    {
+      "pair": "Fed assets y/y vs GDP y/y",
+      "policy": "fed_assets_yoy",
+      "variable": "gdp_yoy",
+      "median_to_2023": NaN,
+      "median_to_2026": -0.5482,
+      "delta": NaN,
+      "median_2024_2026": -0.5473,
+      "same_sign_share": 1.0,
+      "last": -0.5576
+    },
+    {
+      "pair": "Fed assets y/y vs unemployment 6m after",
+      "policy": "fed_assets_yoy",
+      "variable": "unemployment-6",
+      "median_to_2023": NaN,
+      "median_to_2026": 0.2853,
+      "delta": NaN,
+      "median_2024_2026": 0.2818,
+      "same_sign_share": 1.0,
+      "last": 0.2432
+    },
+    {
+      "pair": "rates vs oil",
+      "policy": "fed_funds",
+      "variable": "oil",
+      "median_to_2023": 0.1551,
+      "median_to_2026": 0.2243,
+      "delta": 0.0692,
+      "median_2024_2026": 0.367,
+      "same_sign_share": 0.711,
+      "last": 0.1681
+    },
+    {
+      "pair": "rates vs gold",
+      "policy": "fed_funds",
+      "variable": "gold",
+      "median_to_2023": -0.5373,
+      "median_to_2026": -0.2288,
+      "delta": 0.3085,
+      "median_2024_2026": -0.0843,
+      "same_sign_share": 1.0,
+      "last": -0.2768
+    }
+  ],
+  "bfill_effect": [
+    {
+      "pair": "high rates vs GDP 6m before",
+      "ffill": 0.7275,
+      "bfill": 0.7275,
+      "delta": 0.0
+    },
+    {
+      "pair": "high rates vs low unemployment",
+      "ffill": -0.7232,
+      "bfill": -0.7232,
+      "delta": 0.0
+    },
+    {
+      "pair": "high rates vs M2 velocity",
+      "ffill": 0.6717,
+      "bfill": 0.6491,
+      "delta": -0.0226
+    },
+    {
+      "pair": "high rates vs sticky CPI 12m after",
+      "ffill": 0.5711,
+      "bfill": 0.5711,
+      "delta": 0.0
+    },
+    {
+      "pair": "inversion vs unemployment",
+      "ffill": 0.7762,
+      "bfill": 0.7762,
+      "delta": 0.0
+    },
+    {
+      "pair": "inversion vs GDP 6m before",
+      "ffill": -0.6982,
+      "bfill": -0.6982,
+      "delta": 0.0
+    },
+    {
+      "pair": "inversion vs GDP y/y 12m before",
+      "ffill": -0.6786,
+      "bfill": -0.6786,
+      "delta": 0.0
+    },
+    {
+      "pair": "bank assets vs GDP 6m before",
+      "ffill": 0.6397,
+      "bfill": 0.6397,
+      "delta": 0.0
+    },
+    {
+      "pair": "bank assets vs unemployment 6m before",
+      "ffill": -0.6041,
+      "bfill": -0.6041,
+      "delta": 0.0
+    },
+    {
+      "pair": "bank assets y/y vs GDP y/y",
+      "ffill": 0.1777,
+      "bfill": 0.1777,
+      "delta": 0.0
+    },
+    {
+      "pair": "bank assets y/y vs unemployment 6m after",
+      "ffill": -0.2903,
+      "bfill": -0.2903,
+      "delta": 0.0
+    },
+    {
+      "pair": "bank assets y/y vs S&P 500",
+      "ffill": 0.2632,
+      "bfill": 0.2632,
+      "delta": 0.0
+    },
+    {
+      "pair": "Fed assets vs GDP 6m before",
+      "ffill": -0.1721,
+      "bfill": -0.1721,
+      "delta": 0.0
+    },
+    {
+      "pair": "Fed assets vs unemployment 6m before",
+      "ffill": 0.5815,
+      "bfill": 0.5815,
+      "delta": 0.0
+    },
+    {
+      "pair": "Fed assets y/y vs GDP y/y",
+      "ffill": -0.5482,
+      "bfill": -0.5482,
+      "delta": 0.0
+    },
+    {
+      "pair": "Fed assets y/y vs unemployment 6m after",
+      "ffill": 0.2853,
+      "bfill": 0.2853,
+      "delta": 0.0
+    },
+    {
+      "pair": "rates vs oil",
+      "ffill": 0.2243,
+      "bfill": 0.2243,
+      "delta": 0.0
+    },
+    {
+      "pair": "rates vs gold",
+      "ffill": -0.2288,
+      "bfill": -0.2288,
+      "delta": 0.0
+    }
+  ],
+  "full_sample": [
+    {
+      "pair": "high rates vs GDP 6m before",
+      "pearson_2000_2026": 0.1515,
+      "spearman_2000_2026": -0.0821,
+      "n": 323
+    },
+    {
+      "pair": "high rates vs low unemployment",
+      "pearson_2000_2026": -0.6116,
+      "spearman_2000_2026": -0.6886,
+      "n": 323
+    },
+    {
+      "pair": "high rates vs M2 velocity",
+      "pearson_2000_2026": 0.3198,
+      "spearman_2000_2026": 0.2729,
+      "n": 323
+    },
+    {
+      "pair": "high rates vs sticky CPI 12m after",
+      "pearson_2000_2026": 0.3105,
+      "spearman_2000_2026": 0.4792,
+      "n": 311
+    },
+    {
+      "pair": "inversion vs unemployment",
+      "pearson_2000_2026": 0.6959,
+      "spearman_2000_2026": 0.834,
+      "n": 323
+    },
+    {
+      "pair": "inversion vs GDP 6m before",
+      "pearson_2000_2026": -0.4758,
+      "spearman_2000_2026": -0.3778,
+      "n": 323
+    },
+    {
+      "pair": "inversion vs GDP y/y 12m before",
+      "pearson_2000_2026": -0.6272,
+      "spearman_2000_2026": -0.7345,
+      "n": 323
+    },
+    {
+      "pair": "bank assets vs GDP 6m before",
+      "pearson_2000_2026": 0.9803,
+      "spearman_2000_2026": 0.9982,
+      "n": 323
+    },
+    {
+      "pair": "bank assets vs unemployment 6m before",
+      "pearson_2000_2026": -0.2193,
+      "spearman_2000_2026": -0.3353,
+      "n": 323
+    },
+    {
+      "pair": "bank assets y/y vs GDP y/y",
+      "pearson_2000_2026": -0.0951,
+      "spearman_2000_2026": 0.0336,
+      "n": 323
+    },
+    {
+      "pair": "bank assets y/y vs unemployment 6m after",
+      "pearson_2000_2026": -0.0319,
+      "spearman_2000_2026": 0.1768,
+      "n": 317
+    },
+    {
+      "pair": "bank assets y/y vs S&P 500",
+      "pearson_2000_2026": -0.2193,
+      "spearman_2000_2026": -0.2781,
+      "n": 323
+    },
+    {
+      "pair": "Fed assets vs GDP 6m before",
+      "pearson_2000_2026": 0.8827,
+      "spearman_2000_2026": 0.9316,
+      "n": 288
+    },
+    {
+      "pair": "Fed assets vs unemployment 6m before",
+      "pearson_2000_2026": -0.275,
+      "spearman_2000_2026": -0.4101,
+      "n": 288
+    },
+    {
+      "pair": "Fed assets y/y vs GDP y/y",
+      "pearson_2000_2026": -0.5442,
+      "spearman_2000_2026": -0.248,
+      "n": 276
+    },
+    {
+      "pair": "Fed assets y/y vs unemployment 6m after",
+      "pearson_2000_2026": 0.475,
+      "spearman_2000_2026": 0.5886,
+      "n": 270
+    },
+    {
+      "pair": "rates vs oil",
+      "pearson_2000_2026": -0.1233,
+      "spearman_2000_2026": -0.1844,
+      "n": 323
+    },
+    {
+      "pair": "rates vs gold",
+      "pearson_2000_2026": 0.1202,
+      "spearman_2000_2026": -0.1249,
+      "n": 316
+    }
+  ]
+}

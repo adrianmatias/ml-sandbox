@@ -1,0 +1,125 @@
+{
+  "fetched_at": "2026-12-07",
+  "sources": [
+    {
+      "series": "FED/H15/RIFSPFF_N.M",
+      "url": "https://api.db.nomics.world/v22/series/FED/H15/RIFSPFF_N.M?observations=1",
+      "rows": 868,
+      "start": "1954-07-31",
+      "end": "2026-10-31",
+      "sha256": "615967bebb41a39aa8efb959900451da3c8a798d327111f28eaed2892ae326a5"
+    },
+    {
+      "series": "FED/H15/RIFLGFCY02_N.M",
+      "url": "https://api.db.nomics.world/v22/series/FED/H15/RIFLGFCY02_N.M?observations=1",
+      "rows": 605,
+      "start": "1976-06-30",
+      "end": "2026-10-31",
+      "sha256": "a27c3e0eadccceba95a22309b2dfe2ae42f7cfc92a6bdf27c4dda5934a07c5f1"
+    },
+    {
+      "series": "FED/H15/RIFLGFCY10_N.M",
+      "url": "https://api.db.nomics.world/v22/series/FED/H15/RIFLGFCY10_N.M?observations=1",
+      "rows": 883,
+      "start": "1953-04-30",
+      "end": "2026-10-31",
+      "sha256": "8ac9f4ca2428afb2690774f4e5774b51eb1bc82aed4a28367a8a7722a0491d09"
+    },
+    {
+      "series": "FED/H41/RESPPA_N.WW",
+      "url": "https://api.db.nomics.world/v22/series/FED/H41/RESPPA_N.WW?observations=1",
+      "rows": 1247,
+      "start": "2002-12-18",
+      "end": "2026-11-04",
+      "sha256": "764cefc1a8e9d28b5c04d294d018abe13db3f63d9395d9a67c7097cb7a5a6dfa"
+    },
+    {
+      "series": "FED/H6_H6_M2/M2.M",
+      "url": "https://api.db.nomics.world/v22/series/FED/H6_H6_M2/M2.M?observations=1",
+      "rows": 813,
+      "start": "1959-01-31",
+      "end": "2026-09-30",
+      "sha256": "6554a24bd91668b4929e0ce0ac2db395d4fca70b964ae5b4b32f79be9b2dcb88"
+    },
+    {
+      "series": "FED/H8/B1151NCBAM",
+      "url": "https://api.db.nomics.world/v22/series/FED/H8/B1151NCBAM?observations=1",
+      "rows": 645,
+      "start": "1973-01-31",
+      "end": "2026-09-30",
+      "sha256": "1189cae9475ec9cfef305dd756262ac45c99331756e9f5aa6e7ea0eee2a32ffe"
+    },
+    {
+      "series": "LNS14000000",
+      "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/ (cached in data/refresh/raw/bls)",
+      "rows": 683,
+      "start": "1970-01-01",
+      "end": "2026-11-01",
+      "sha256": "8116b27835194ab93c46eb82d7647253fd1f2461d0ca9d5fe8d1ecbf82115d8b"
+    },
+    {
+      "series": "CUUR0000SA0",
+      "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/ (cached in data/refresh/raw/bls)",
+      "rows": 682,
+      "start": "1970-01-01",
+      "end": "2026-10-01",
+      "sha256": "8116b27835194ab93c46eb82d7647253fd1f2461d0ca9d5fe8d1ecbf82115d8b"
+    },
+    {
+      "series": "BLS/cu/CUUR0000SA0L1E",
+      "url": "https://api.db.nomics.world/v22/series/BLS/cu/CUUR0000SA0L1E?observations=1",
+      "rows": 817,
+      "start": "1957-01-01",
+      "end": "2025-01-01",
+      "sha256": "050bd87519eefefd489c0c744af78b461af6804a91242a817562f776e2c076ec"
+    },
+    {
+      "series": "CUUR0000SA0L1E",
+      "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/ (cached in data/refresh/raw/bls)",
+      "rows": 82,
+      "start": "2020-01-01",
+      "end": "2026-10-01",
+      "sha256": "27430cfab75c652581f2b59fc61683f8cd0e2655df8db3189d59b86c8ec2c2bc"
+    },
+    {
+      "series": "BEA NIPA A191RC (nominal GDP)",
+      "url": "https://apps.bea.gov/national/Release/TXT/NipaDataQ.txt",
+      "rows": 319,
+      "start": "1947-01-01",
+      "end": "2026-07-01",
+      "sha256": "56e46669144568702da248a9eb8894d889c1b00c81ce351fb05739351baf63dd"
+    },
+    {
+      "series": "Atlanta Fed core sticky CPI",
+      "url": "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/data/sticky-price/sticky-price-data.xlsx",
+      "rows": 718,
+      "start": "1967-01-01",
+      "end": "2026-10-01",
+      "sha256": "0890a3d7eaba2d30f40d0270316879a5a4942ac7e18440895bcc6abb5a7c8d1a"
+    },
+    {
+      "series": "EIA RWTC daily WTI spot",
+      "url": "https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls",
+      "rows": 9555,
+      "start": "1986-01-03",
+      "end": "2026-12-01",
+      "sha256": "d2be8d6e06654b34e534a51e3aa2252580a1a77fbe68ba4abd238b81ee4647bd"
+    },
+    {
+      "series": "Yahoo GC=F",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=0&period2=1796660114&interval=1d",
+      "rows": 6676,
+      "start": "2000-08-30",
+      "end": "2026-12-07",
+      "sha256": "8a7e0ca7d1dd1011674cdc622c0960d17ffcc081a193161951deaf7ae2380c64"
+    },
+    {
+      "series": "Yahoo ^GSPC",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=0&period2=1796660114&interval=1d",
+      "rows": 14355,
+      "start": "1970-01-02",
+      "end": "2026-12-07",
+      "sha256": "6fbbeada48d822b1186571687a378d210ae6c83264980b3f306a3124d915b6ff"
+    }
+  ]
+}

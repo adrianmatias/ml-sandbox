@@ -1,0 +1,19 @@
+pair,ffill,bfill,delta
+high rates vs GDP 6m before,0.7275,0.7275,0.0
+high rates vs low unemployment,-0.7232,-0.7232,0.0
+high rates vs M2 velocity,0.6717,0.6491,-0.0226
+high rates vs sticky CPI 12m after,0.5711,0.5711,0.0
+inversion vs unemployment,0.7762,0.7762,0.0
+inversion vs GDP 6m before,-0.6982,-0.6982,0.0
+inversion vs GDP y/y 12m before,-0.6786,-0.6786,0.0
+bank assets vs GDP 6m before,0.6397,0.6397,0.0
+bank assets vs unemployment 6m before,-0.6041,-0.6041,0.0
+bank assets y/y vs GDP y/y,0.1777,0.1777,0.0
+bank assets y/y vs unemployment 6m after,-0.2903,-0.2903,0.0
+bank assets y/y vs S&P 500,0.2632,0.2632,0.0
+Fed assets vs GDP 6m before,-0.1721,-0.1721,0.0
+Fed assets vs unemployment 6m before,0.5815,0.5815,0.0
+Fed assets y/y vs GDP y/y,-0.5482,-0.5482,0.0
+Fed assets y/y vs unemployment 6m after,0.2853,0.2853,0.0
+rates vs oil,0.2243,0.2243,0.0
+rates vs gold,-0.2288,-0.2288,0.0

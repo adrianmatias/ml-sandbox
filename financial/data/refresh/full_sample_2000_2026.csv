@@ -1,0 +1,19 @@
+pair,pearson_2000_2026,spearman_2000_2026,n
+high rates vs GDP 6m before,0.1515,-0.0821,323
+high rates vs low unemployment,-0.6116,-0.6886,323
+high rates vs M2 velocity,0.3198,0.2729,323
+high rates vs sticky CPI 12m after,0.3105,0.4792,311
+inversion vs unemployment,0.6959,0.834,323
+inversion vs GDP 6m before,-0.4758,-0.3778,323
+inversion vs GDP y/y 12m before,-0.6272,-0.7345,323
+bank assets vs GDP 6m before,0.9803,0.9982,323
+bank assets vs unemployment 6m before,-0.2193,-0.3353,323
+bank assets y/y vs GDP y/y,-0.0951,0.0336,323
+bank assets y/y vs unemployment 6m after,-0.0319,0.1768,317
+bank assets y/y vs S&P 500,-0.2193,-0.2781,323
+Fed assets vs GDP 6m before,0.8827,0.9316,288
+Fed assets vs unemployment 6m before,-0.275,-0.4101,288
+Fed assets y/y vs GDP y/y,-0.5442,-0.248,276
+Fed assets y/y vs unemployment 6m after,0.475,0.5886,270
+rates vs oil,-0.1233,-0.1844,323
+rates vs gold,0.1202,-0.1249,316
