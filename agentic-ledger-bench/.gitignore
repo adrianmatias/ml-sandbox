@@ -4,3 +4,6 @@ __pycache__/
 .bsp/
 .metals/
 .semgrep-home/
+
+# Obsidian: settings and hotkeys are per machine (the vault is in the app's registry, the repo is not)
+.obsidian/
