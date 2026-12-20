@@ -13,3 +13,7 @@ Is recommended to use `conda` for managing dependencies:
 cd ml-sandbox
 conda env create -f environment.yaml
 ```
+
+## License
+
+MITNC-1.0 (see [LICENSE](LICENSE)). Subprojects keep their own upstream notices.

@@ -4,7 +4,8 @@ version = "0.1.0"
 description = "Compute rank for top boxers using pagerank on match graph"
 readme = "README.md"
 requires-python = ">=3.10"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 dependencies = [
     "requests",
     "beautifulsoup4",
