@@ -16,4 +16,4 @@ conda env create -f environment.yaml
 
 ## License
 
-MITNC-1.0 (see [LICENSE](LICENSE)). Subprojects keep their own upstream notices.
+MIT (see [LICENSE](LICENSE)). Subprojects keep their own upstream notices.

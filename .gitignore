@@ -74,3 +74,8 @@
 
 __pycache__/
 *.py[cod]
+
+# editor state and checkpoints are per machine; ignore them wholesale
+.idea/
+.ipynb_checkpoints/
+/pat
